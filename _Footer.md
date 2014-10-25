@@ -1,1 +1,1 @@
-© 2014 castLabs GmbH
+© 2014 [castLabs GmbH](http://www.castlabs.com)
