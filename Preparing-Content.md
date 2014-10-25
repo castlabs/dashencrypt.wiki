@@ -18,4 +18,4 @@ DASH.encrypt itself does not encode content. Therefore you need encode the conte
 		
 1. Create audio file encoded at 69k stereo, HE-AAC codec:
 
-       $ ffmpeg -i sintel-1024-surround.mp4 -vn -ac 2 -acodec libfdk_aac -profile:a aac_he -ab 64k sou_rep_1.mp4
+        $ ffmpeg -i sintel-1024-surround.mp4 -vn -ac 2 -acodec libfdk_aac -profile:a aac_he -ab 64k sou_rep_1.mp4
